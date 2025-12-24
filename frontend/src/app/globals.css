@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+:root {
+  --background: #020617;
+  --foreground: #ffffff;
+  --neon-blue: #00f2ff;
+  --neon-glow: rgba(0, 242, 255, 0.4);
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .border-neon {
+    border: 1px solid var(--neon-blue);
+    box-shadow: 0 0 25px rgba(0, 242, 255, 0.6), inset 0 0 10px rgba(0, 242, 255, 0.4);
+    transition: all 0.3s ease;
+  }
+
+  .border-neon:hover {
+    box-shadow: 0 0 40px rgba(0, 242, 255, 0.8), inset 0 0 15px rgba(0, 242, 255, 0.5);
+  }
+
+  .text-neon {
+    color: var(--neon-blue);
+    text-shadow: 0 0 15px rgba(0, 242, 255, 0.8), 0 0 30px rgba(0, 242, 255, 0.4);
+  }
+
+  .bg-glass {
+    background: rgba(15, 23, 42, 0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  .drop-shadow-neon-small {
+    filter: drop-shadow(0 0 5px rgba(0, 242, 255, 0.3));
+  }
+}
+
+/* Custom Animations */
+@keyframes sway {
+
+  0%,
+  100% {
+    transform: rotate(-2deg);
+  }
+
+  50% {
+    transform: rotate(2deg);
+  }
+}
+
+@keyframes sway-long {
+
+  0%,
+  100% {
+    transform: rotate(-1deg);
+  }
+
+  50% {
+    transform: rotate(1deg);
+  }
+}
+
+.animate-sway {
+  animation: sway 3s ease-in-out infinite;
+}
+
+.animate-sway-long {
+  animation: sway-long 4s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+  0% {
+    box-shadow: 0 0 5px var(--neon-glow);
+  }
+
+  50% {
+    box-shadow: 0 0 20px var(--neon-glow);
+  }
+
+  100% {
+    box-shadow: 0 0 5px var(--neon-glow);
+  }
+}
+
+.animate-glow {
+  animation: glowPulse 3s infinite ease-in-out;
+}

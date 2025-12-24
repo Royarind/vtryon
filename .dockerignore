@@ -1,0 +1,16 @@
+.git
+.gitignore
+node_modules
+.next
+backend/outputs
+backend/__pycache__
+backend/.env
+frontend/node_modules
+frontend/.next
+README.md
+task.md
+walkthrough.md
+implementation_plan.md
+docker-compose.yml
+Dockerfile
+.dockerignore

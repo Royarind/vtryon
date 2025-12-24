@@ -1,0 +1,12 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+      - "3000:3000"
+    volumes:
+      - ./backend/outputs:/app/backend/outputs
+      - ./backend/closet_db.json:/app/backend/closet_db.json
+    env_file:
+      - backend/.env
+    restart: always

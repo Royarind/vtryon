@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+ENV/
+env/
+
+# Node.js
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OmniTry Specific
+backend/outputs/*
+!backend/outputs/.gitkeep
+backend/assets/backgrounds/*
+!backend/assets/backgrounds/.gitkeep
+backend/closet_db.json
+
+# OS files
+.DS_Store
+Thumbs.db
